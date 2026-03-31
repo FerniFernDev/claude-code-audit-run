@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-audit-run",
+  "version": "1.0.0",
+  "description": "Automated audit-fix-reaudit loop — finds every bug, verifies each one is real, fixes all issues, re-audits until zero bugs remain. No permission needed, no hand-holding.",
+  "author": {
+    "name": "FerniFernDev",
+    "url": "https://github.com/FerniFernDev"
+  },
+  "license": "MIT",
+  "keywords": ["audit", "debugging", "code-quality", "bug-fix", "verification", "testing", "qa"]
+}
