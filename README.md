@@ -20,22 +20,16 @@ Built from a real production incident where a partial audit found 1 bug, but a f
 
 ## Installation
 
-Add to your `~/.claude/settings.json`:
+**As a Claude Code plugin:**
 
-```json
-{
-  "extraKnownMarketplaces": {
-    "claude-code-audit-run": {
-      "source": {
-        "source": "github",
-        "repo": "FerniFernDev/claude-code-audit-run"
-      }
-    }
-  }
-}
+```bash
+claude plugins add FerniFernDev/claude-code-audit-run
 ```
 
-Then enable the plugin in Claude Code's `/plugins` menu.
+**As a personal skill (no plugin system needed):**
+
+1. Copy `skills/audit-run/SKILL.md` to `~/.claude/skills/audit-run/SKILL.md`
+2. Restart Claude Code — the skill will be available immediately
 
 ## Usage
 
